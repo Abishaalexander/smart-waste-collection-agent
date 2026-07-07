@@ -1,0 +1,6 @@
+{
+  "name": "Smart Waste Collection & Overflow Bin Agent",
+  "description": "An AI-powered agent for real-time monitoring, classification, predictive collection recommendation, and intelligent conversation for smart city waste bins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
